@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Pulse 5</string>
+    <string name="status_active">Active</string>
+    <string name="status_standby">Standby</string>
+    <string name="action_turn_on">Turn On Beeper</string>
+    <string name="action_turn_off">Turn Off Beeper</string>
+    <string name="action_test_beep">Test Beep</string>
+    <string name="action_reset_cycle">Reset</string>
+    <string name="notification_channel_name">Interval Beeper</string>
+    <string name="notification_channel_desc">Shows the live countdown and lets you turn off the beeper.</string>
+    <string name="notification_title_active">Pulse 5 Active</string>
+    <string name="notification_action_turn_off">Turn Off</string>
+    <string name="label_interval">Beep Interval</string>
+    <string name="label_sound_profile">Beep Tone</string>
+    <string name="label_volume">Beep Volume</string>
+    <string name="label_vibrate">Vibrate on Beep</string>
+    <string name="permission_notif_hint">Enable notifications to see the countdown and quick Turn Off button while the app is in the background.</string>
+    <string name="permission_notif_enable">Enable</string>
+</resources>
